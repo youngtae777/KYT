@@ -1,0 +1,276 @@
+﻿<!DOCTYPE html>
+<html lang="ko" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>탐사 후 비하인드 4회 | 무너진 교권과 방치된 죽음</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Noto+Serif+KR:wght@400;600;700;900&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Noto Sans KR', sans-serif;
+      background-color: #09090b;
+      color: #e4e4e7;
+    }
+    .font-serif-kr {
+      font-family: 'Noto Serif KR', serif;
+    }
+    .panel-card {
+      background: rgba(24, 24, 27, 0.88);
+      border: 1px solid rgba(63, 63, 70, 0.55);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-red-900 selection:text-white">
+
+  <!-- 상단 네비게이션 -->
+  <header class="sticky top-0 z-50 bg-zinc-950/95 border-b border-zinc-800 backdrop-blur-md">
+    <div class="max-w-5xl mx-auto px-4 h-14 flex items-center justify-between">
+      <div class="flex items-center space-x-2.5">
+        <span class="px-2 py-0.5 text-xs font-black tracking-wider bg-red-700 text-white rounded-sm">탐사 후 비하인드 4회</span>
+        <span class="text-sm font-bold text-zinc-200 hidden sm:inline">무너진 교권과 방치된 죽음</span>
+      </div>
+      <nav class="flex items-center space-x-4 text-xs font-medium text-zinc-400">
+        <a href="#broadcast-video" class="hover:text-white transition">방송 다시보기</a>
+        <a href="#chapter-1" class="hover:text-white transition">47통의 전화</a>
+        <a href="#chapter-2" class="hover:text-white transition">통계·법적모순</a>
+        <a href="#chapter-4" class="text-red-400 hover:text-red-300 font-bold transition">수임료 족쇄</a>
+        <a href="index.html" class="px-2.5 py-1 bg-zinc-800 hover:bg-zinc-700 text-zinc-200 rounded border border-zinc-700 transition">1편 리포트 ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 히어로 헤더 -->
+  <section class="py-16 md:py-24 px-4 bg-gradient-to-b from-zinc-950 via-zinc-900 to-zinc-950 border-b border-zinc-800">
+    <div class="max-w-4xl mx-auto text-center">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-zinc-900 border border-zinc-700 text-xs text-zinc-300 mb-6">
+        <span>출연: <strong class="text-white">우경오 앵커 · 엄태원 PD</strong></span>
+        <span class="text-zinc-600">|</span>
+        <span>구성: 스튜디오 대담 + VCR 2회 (약 15분)</span>
+      </div>
+      <h1 class="font-serif-kr text-3xl md:text-5xl font-black text-white leading-tight mb-6">
+        무너진 교권과 방치된 죽음<br/>
+        <span class="text-red-500">제주 중학교 교사 사망</span>, 막을 수는 없었나?
+      </h1>
+      <p class="text-zinc-400 text-sm md:text-base max-w-2xl mx-auto leading-relaxed">
+        서이초 사건 이후 바뀐 것은 무엇인가. 홀로 벼랑 끝으로 내몰린 참스승의 비극부터, 순직 인정 뒤 유가족에게 가압류 족쇄를 채운 부당 수임료 소송까지 사건의 이면을 끝까지 추적했습니다.
+      </p>
+    </div>
+  </section>
+
+  <!-- 유튜브 영상 플레이어 (t=156s 연동) -->
+  <section id="broadcast-video" class="py-14 px-4 bg-zinc-950 border-b border-zinc-900">
+    <div class="max-w-4xl mx-auto">
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+        <h2 class="text-base md:text-lg font-bold text-white flex items-center gap-2">
+          <span class="w-2.5 h-2.5 rounded-full bg-red-600"></span>
+          &lt;탐사 후 비하인드 - 4회&gt; 본방송 영상
+        </h2>
+        <div class="flex gap-2 text-xs">
+          <button onclick="jumpTime(0)" class="px-3 py-1 bg-zinc-800 hover:bg-zinc-700 text-zinc-300 rounded border border-zinc-700 transition">오프닝부터</button>
+          <button onclick="jumpTime(156)" class="px-3 py-1 bg-red-950 hover:bg-red-900 text-red-300 rounded border border-red-800 font-bold transition">02:36 핵심 대담 바로보기</button>
+        </div>
+      </div>
+
+      <div class="relative w-full aspect-video rounded-xl overflow-hidden border border-zinc-800 shadow-2xl bg-black">
+        <iframe
+          id="behind-player"
+          class="absolute inset-0 w-full h-full"
+          src="https://www.youtube.com/embed/O8rir0cYe5U?start=156"
+          title="탐사 후 비하인드 4회"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen>
+        </iframe>
+      </div>
+      <div class="mt-3 flex justify-between items-center text-xs text-zinc-500">
+        <span>* 지정하신 핵심 대담 구간(02:36 / 156초)으로 자동 설정되어 있습니다.</span>
+        <a href="https://www.youtube.com/watch?v=O8rir0cYe5U&t=156s" target="_blank" rel="noopener noreferrer" class="text-zinc-400 hover:text-white underline">
+          유튜브에서 직접 보기 ↗
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 대담 1 & 2: 47통의 전화와 민원대응팀 통계 -->
+  <section id="chapter-1" class="py-16 px-4 bg-zinc-900/40 border-b border-zinc-800">
+    <div class="max-w-5xl mx-auto">
+      <div class="mb-10">
+        <span class="text-red-500 font-bold text-xs tracking-widest">PART 01 & 02 · 대담 요약</span>
+        <h2 class="font-serif-kr text-2xl md:text-3xl font-bold text-white mt-1">47통의 전화, 그리고 작동하지 않은 '교권 보호 5법'</h2>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6 mb-10">
+        <div class="panel-card p-6 rounded-xl border-l-4 border-l-amber-500">
+          <div class="text-xs text-amber-400 font-bold mb-2">대담 1 · 비극의 시작</div>
+          <h3 class="text-lg font-bold text-white mb-3">“선생님이 무서워 학교 안 간다” 왜곡된 훈육과 잔인한 기다림</h3>
+          <ul class="space-y-2.5 text-sm text-zinc-300 leading-relaxed">
+            <li>• 일요일 밤 11시에도 문제 풀이를 답해주고 사비로 짜장면을 사주던 헌신적인 교사였습니다.</li>
+            <li>• 교내 흡연 학생을 훈육한 뒤 비평준화 지역 고입 출결 관리를 위해 결석 안내 전화를 걸었으나, 학생 측의 왜곡으로 <strong class="text-white">새벽·주말 포함 47통의 항의 연락</strong>이 쏟아졌습니다.</li>
+            <li>• 학부모가 "학교로 가겠다"고 통보한 뒤 오지 않는 일을 반복했고, 학교 관계자는 <strong class="text-red-400">“학부모 따지는 걸 해결한 다음에 병가를 내라”</strong>며 SOS를 외면했습니다.</li>
+          </ul>
+        </div>
+
+        <div class="panel-card p-6 rounded-xl border-l-4 border-l-red-600">
+          <div class="text-xs text-red-400 font-bold mb-2">대담 2 · 껍데기뿐인 민원대응팀</div>
+          <h3 class="text-lg font-bold text-white mb-3">전국 학교 민원 13만 4천여 건, 교장 해결은 17.3%뿐</h3>
+          <p class="text-sm text-zinc-300 leading-relaxed mb-4">
+            2023년 서이초 사건 이후 민원 처리의 최종 책임자를 학교장으로 명시했으나, 2024~2025년 통계는 제도가 철저히 겉돌고 있음을 보여줍니다.
+          </p>
+          <!-- 시각화 바 차트 -->
+          <div class="space-y-3 bg-zinc-950 p-4 rounded-lg border border-zinc-800">
+            <div>
+              <div class="flex justify-between text-xs mb-1">
+                <span class="text-zinc-300 font-bold">담당 교사가 직접 감당</span>
+                <span class="text-red-400 font-black">60.3%</span>
+              </div>
+              <div class="w-full bg-zinc-800 h-2.5 rounded-full overflow-hidden">
+                <div class="bg-red-600 h-full" style="width: 60.3%"></div>
+              </div>
+            </div>
+            <div>
+              <div class="flex justify-between text-xs mb-1">
+                <span class="text-zinc-400">학교장이 직접 해결</span>
+                <span class="text-amber-400 font-bold">17.3%</span>
+              </div>
+              <div class="w-full bg-zinc-800 h-2.5 rounded-full overflow-hidden">
+                <div class="bg-amber-500 h-full" style="width: 17.3%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- VCR 1 핵심 녹취 -->
+      <div class="bg-zinc-950 border border-zinc-800 rounded-xl p-6">
+        <div class="text-xs font-bold text-zinc-500 uppercase mb-3">VCR 1 · 유가족 및 학교 관계자 녹취</div>
+        <div class="grid md:grid-cols-2 gap-4 text-sm">
+          <blockquote class="p-4 rounded bg-zinc-900/80 border-l-2 border-red-500 text-zinc-300">
+            “만약 병가 내서 그냥 빠져버리면 더 빌미를 제공할 수 있지 않을까 생각이 되는데... <strong class="text-white">학부모가 이 따지는 걸 해결한 다음에 병가를 내는 거는 괜찮을 것 같아.</strong>”
+            <footer class="text-xs text-zinc-500 mt-2">- 제주 ○○중학교 관계자 통화 녹취</footer>
+          </blockquote>
+          <blockquote class="p-4 rounded bg-zinc-900/80 border-l-2 border-zinc-500 text-zinc-300">
+            “교장, 교감이 도와주셨다든가 했으면 안 죽었을 수도 있는데 <strong class="text-white">다 모른 척한 거죠.</strong>”
+            <footer class="text-xs text-zinc-500 mt-2">- 고 현○○ 교사 아내</footer>
+          </blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 대담 3: 법적 사각지대 -->
+  <section id="chapter-2" class="py-16 px-4 bg-zinc-950 border-b border-zinc-800">
+    <div class="max-w-5xl mx-auto">
+      <div class="mb-10">
+        <span class="text-amber-500 font-bold text-xs tracking-widest">PART 03 · 법과 제도의 역설</span>
+        <h2 class="font-serif-kr text-2xl md:text-3xl font-bold text-white mt-1">교사의 손발 묶는 법 조항… “방임이 곧 생존”</h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="panel-card p-6 rounded-xl">
+          <div class="text-red-500 font-black text-sm mb-2">아동복지법 제17조 5호</div>
+          <h3 class="font-bold text-white mb-2">모호한 '정서적 학대' 기준</h3>
+          <p class="text-xs text-zinc-400 leading-relaxed">
+            기준이 지나치게 포괄적이어서 교사의 정당한 훈계에도 학생이 수치심이나 불쾌감을 느꼈다고 주장하면 즉시 아동학대로 신고됩니다.
+          </p>
+        </div>
+
+        <div class="panel-card p-6 rounded-xl">
+          <div class="text-red-500 font-black text-sm mb-2">아동학대처벌법 제7조</div>
+          <h3 class="font-bold text-white mb-2">신고의무자 가중처벌</h3>
+          <p class="text-xs text-zinc-400 leading-relaxed">
+            수업 중 잠자는 학생을 깨우려 어깨를 건드리는 행위조차 신체적 학대·강제추행으로 몰리며 일반인보다 가중처벌을 받습니다.
+          </p>
+        </div>
+
+        <div class="panel-card p-6 rounded-xl">
+          <div class="text-amber-500 font-black text-sm mb-2">교권보호위원회 형평성</div>
+          <h3 class="font-bold text-white mb-2">생기부 미기재·솜방망이 처분</h3>
+          <p class="text-xs text-zinc-400 leading-relaxed">
+            학생 간 폭력은 학교생활기록부에 기재하면서, 정작 교사를 폭행하거나 교권을 침해한 중대 행위는 생기부에 기재조차 되지 않습니다.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 대담 4: 노무법인 수임료 분쟁 심층 고발 -->
+  <section id="chapter-4" class="py-20 px-4 bg-gradient-to-b from-red-950/20 via-zinc-950 to-zinc-950 border-b border-zinc-800">
+    <div class="max-w-5xl mx-auto">
+      <div class="mb-10">
+        <span class="px-2.5 py-1 bg-red-900/60 text-red-300 border border-red-700 text-xs font-bold rounded">PART 04 · 단독 후속 취재</span>
+        <h2 class="font-serif-kr text-2xl md:text-4xl font-bold text-white mt-3">슬픔을 파고든 '수임료 족쇄'… 두 번 우는 유가족</h2>
+        <p class="text-zinc-400 text-sm mt-2">순직 인정의 기쁨도 잠시, 장례 이틀 만에 맺어진 불공정 위임계약이 유가족의 집과 재산을 위협하고 있습니다.</p>
+      </div>
+
+      <!-- 핵심 수치 3단 요약 -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-10">
+        <div class="p-5 rounded-xl bg-zinc-900 border border-red-900/50">
+          <div class="text-xs text-zinc-400 mb-1">노무법인 청구 수임료</div>
+          <div class="text-2xl md:text-3xl font-black text-red-500">5,100만 원</div>
+          <div class="text-xs text-zinc-500 mt-1">유족보상금 기준 30% 상회</div>
+        </div>
+        <div class="p-5 rounded-xl bg-zinc-900 border border-zinc-800">
+          <div class="text-xs text-zinc-400 mb-1">유족 선지급 후 잔액 압박</div>
+          <div class="text-2xl md:text-3xl font-black text-white">2,500만 원 지급</div>
+          <div class="text-xs text-zinc-500 mt-1">조정 요청 거부 및 연 12% 이자 청구</div>
+        </div>
+        <div class="p-5 rounded-xl bg-zinc-900 border border-zinc-800">
+          <div class="text-xs text-zinc-400 mb-1">담당 노무사 제주 방문 횟수</div>
+          <div class="text-2xl md:text-3xl font-black text-amber-400">단 2~3회</div>
+          <div class="text-xs text-zinc-500 mt-1">핵심 입증 자료는 아내가 직접 수집</div>
+        </div>
+      </div>
+
+      <!-- 타임라인 상세 -->
+      <div class="panel-card p-6 md:p-8 rounded-xl space-y-6">
+        <h3 class="font-bold text-lg text-white border-b border-zinc-800 pb-3">부당 수임료 소송 및 가압류 압박 경과</h3>
+        <div class="space-y-4 text-sm">
+          <div class="flex gap-4">
+            <span class="text-red-400 font-bold shrink-0 w-24">장례 이틀 후</span>
+            <p class="text-zinc-300">교사노조 소개로 만난 노무사와 경황없는 상태에서 위임계약 서명. 계약서에는 <strong class="text-white">사건명과 구체적 금액 대신 비율(%)만 표기</strong>되었고, 임의 해지 시 성공보수 전액을 물리는 독소조항이 포함됨.</p>
+          </div>
+          <div class="flex gap-4">
+            <span class="text-red-400 font-bold shrink-0 w-24">순직 인정 후</span>
+            <p class="text-zinc-300">아내가 직접 발로 뛰며 입증 자료를 모아 순직이 인정되자 5,100만 원 청구. 노무법인은 유족 동의 없이 고인의 순직 사례를 <strong class="text-white">자사 홈페이지 홍보에 활용</strong>해 비밀유지 의무까지 위반.</p>
+          </div>
+          <div class="flex gap-4">
+            <span class="text-red-400 font-bold shrink-0 w-24">소송·가압류</span>
+            <p class="text-zinc-300">2,500만 원을 먼저 지급한 유족이 잔액 조정을 사정했으나 거부당함. 원금에 <strong class="text-red-400">연 12% 이자·변호사 비용 청구 소송 및 재산 가압류 문서</strong> 발송.</p>
+          </div>
+          <div class="flex gap-4">
+            <span class="text-amber-400 font-bold shrink-0 w-24">2025. 11. 05</span>
+            <p class="text-zinc-300">유가족과 제주 지역 7개 교육·시민단체가 제주도의회에서 기자회견을 열고 <strong class="text-white">“유가족을 두 번 죽이는 소송 취하 및 가압류 중단”</strong> 촉구.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 클로징 & 연대 -->
+  <footer class="py-16 px-4 bg-zinc-950 text-center">
+    <div class="max-w-3xl mx-auto">
+      <p class="font-serif-kr text-lg md:text-xl text-zinc-200 leading-relaxed mb-6">
+        “현장의 교사들이 바라는 건 거창한 특권이 아닙니다.<br/>
+        악성 민원으로부터 최소한의 보호를 받고, 잘못된 행동을 하는 아이에게 <span class="text-red-400 font-bold">‘안 된다’</span>고 말할 수 있는 당연한 교육권,<br/>
+        그리고 억울한 죽음 앞에 <span class="text-red-400 font-bold">유가족이 두 번 울지 않는 상식적인 사회</span>입니다.”
+      </p>
+      <div class="text-xs text-zinc-500 space-y-1">
+        <p>탐사 후 비하인드 4회 | 진행: 우경오 앵커 · 취재: 탐사추적팀 엄태원 PD</p>
+        <p class="pt-4"><a href="index.html" class="text-zinc-400 hover:text-white underline">← 1편 특집 리포트 메인으로 돌아가기</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function jumpTime(sec) {
+      const iframe = document.getElementById('behind-player');
+      iframe.src = `https://www.youtube.com/embed/O8rir0cYe5U?start=${sec}&autoplay=1`;
+      document.getElementById('broadcast-video').scrollIntoView({ behavior: 'smooth' });
+    }
+  </script>
+</body>
+</html>
